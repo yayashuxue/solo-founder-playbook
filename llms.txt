@@ -1,0 +1,29 @@
+# Solo Founder Playbook
+
+> Solo Founder Playbook (SFP) is a free, open-source (MIT) set of six startup skills for Claude Code and OpenAI Codex. The skills answer from a knowledge base of 81 patterns across 11 startup topics, extracted from 101 Starter Story founder interviews. Counts are the number of interviews (out of 101) that mentioned a pattern; categories overlap and counts do not show causation.
+
+Site: https://sfp.fyi/ (English) and https://sfp.fyi/cn (Chinese)
+Source code and data: https://github.com/yayashuxue/solo-founder-playbook
+
+## Skills
+
+- /solo-analyze: evaluate a startup idea against idea-origin, validation, and failure patterns
+- /solo-failures: diagnose failure risks, run a pre-mortem or post-mortem against seven failure modes
+- /solo-growth: growth and marketing channel recommendations for your business and stage
+- /solo-patterns: browse and search the pattern database by topic or keyword
+- /solo-playbook: turn a specific goal into data-backed steps
+- /solo-roast: stress-test a startup plan with direct, evidence-based critique
+
+## Articles
+
+- [Six startup skills built from 101 founder interviews](https://sfp.fyi/blog/six-skills-from-101-founder-interviews): what the toolkit does, what the data contains, and how to use each skill
+- [Why solo founders fail: seven failure modes from 101 interviews](https://sfp.fyi/blog/seven-founder-failure-modes): failure modes with counts, early warning signs, and cheapest interventions
+- [How 101 founder interviews became a searchable playbook](https://sfp.fyi/blog/starter-story-pipeline): the five-step pipeline behind the data
+- [All articles](https://sfp.fyi/blog)
+
+## Try and install
+
+- [Try in the browser, no install](https://sfp.fyi/try)
+- [Install instructions for Claude Code and Codex](https://github.com/yayashuxue/solo-founder-playbook#install)
+- [Pattern data (patterns.json)](https://github.com/yayashuxue/solo-founder-playbook/blob/main/knowledge/patterns.json)
+- [Failure taxonomy](https://github.com/yayashuxue/solo-founder-playbook/blob/main/skills/solo-failures/knowledge/failure-modes.md)
