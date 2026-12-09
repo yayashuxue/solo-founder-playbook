@@ -891,7 +891,7 @@ footer .legal a:hover { color: var(--red); }
     </div>
     <code id="cmd-agent" class="copy-source" aria-hidden="true">请根据 https://sfp.fyi/setup.md 在我当前的 AI 编程环境里安装 Solo Founder Playbook，并告诉我六个技能怎么调用。</code>
     <div class="install" id="install-section">
-      <div class="install-intro"><strong>在 Claude Code 或 Codex 中使用</strong><button type="button" class="copy-btn" data-copy="agent">复制安装请求</button></div>
+      <div class="install-intro"><strong>在 Claude Code、Codex、Cursor、Gemini CLI、Copilot 等中使用</strong><button type="button" class="copy-btn" data-copy="agent">复制安装请求</button></div>
       <div class="block">
         <button type="button" class="copy-btn" data-copy="claude">复制</button>
         <div class="label">▲ Claude Code · 推荐 plugin 安装</div>
@@ -905,6 +905,18 @@ footer .legal a:hover { color: var(--red); }
         <code id="cmd-codex"><span class="cmt"># 同样的 6 个技能，codex 版本</span>
 git clone --depth 1 <span class="var">https://github.com/yayashuxue/solo-founder-playbook.git</span> ~/.codex/skills/solo-founder-playbook && bash ~/.codex/skills/solo-founder-playbook/install-codex.sh</code>
       </div>
+      <div class="block">
+        <button type="button" class="copy-btn" data-copy="any">复制</button>
+        <div class="label">▲ 任意 agent · Cursor、Gemini CLI、Copilot、OpenCode、Windsurf 等 70+ 个</div>
+        <code id="cmd-any"><span class="cmt"># 会问你要装到本机哪些 agent</span>
+npx skills add <span class="var">yayashuxue/solo-founder-playbook</span> -g</code>
+      </div>
+      <div class="block">
+        <button type="button" class="copy-btn" data-copy="gemini">复制</button>
+        <div class="label">▲ Gemini CLI · 扩展</div>
+        <code id="cmd-gemini">gemini extensions install <span class="var">https://github.com/yayashuxue/solo-founder-playbook</span></code>
+      </div>
+      <div style="display:flex;justify-content:center;margin-top:14px;"><a class="btn outline-dark" href="https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dhttps%253A%252F%252Fgithub.com%252Fyayashuxue%252Fsolo-founder-playbook%26plugin%3Dsolo-founder-playbook" target="_blank" rel="noopener">一键装到 VS Code（Copilot）↗</a></div>
     </div>
 
     <div class="hero-stats">
@@ -1113,6 +1125,8 @@ git clone --depth 1 <span class="var">https://github.com/yayashuxue/solo-founder
     agent: 'cmd-agent',
     claude: 'cmd-claude',
     codex: 'cmd-codex',
+    any: 'cmd-any',
+    gemini: 'cmd-gemini',
   };
   document.querySelectorAll('.copy-btn').forEach(btn => {
     btn.addEventListener('click', async () => {
