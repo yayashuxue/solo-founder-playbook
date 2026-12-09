@@ -957,7 +957,7 @@ footer .legal a:hover { color: var(--red); }
     </div>
     <code id="cmd-agent" class="copy-source" aria-hidden="true">Set up Solo Founder Playbook for my current coding agent. Follow https://sfp.fyi/setup.md and tell me how to use the six skills.</code>
     <div class="install" id="install-section">
-      <div class="install-intro"><strong>Use it in Claude Code or Codex</strong><button type="button" class="copy-btn" data-copy="agent">Copy setup request</button></div>
+      <div class="install-intro"><strong>Use it in Claude Code, Codex, Cursor, Gemini CLI, Copilot and more</strong><button type="button" class="copy-btn" data-copy="agent">Copy setup request</button></div>
       <div class="block">
         <button type="button" class="copy-btn" data-copy="claude">Copy</button>
         <div class="label">▲ Claude Code · plugin install (recommended)</div>
@@ -971,6 +971,18 @@ footer .legal a:hover { color: var(--red); }
         <code id="cmd-codex"><span class="cmt"># same 6 skills, codex flavor</span>
 git clone --depth 1 <span class="var">https://github.com/yayashuxue/solo-founder-playbook.git</span> ~/.codex/skills/solo-founder-playbook && bash ~/.codex/skills/solo-founder-playbook/install-codex.sh</code>
       </div>
+      <div class="block">
+        <button type="button" class="copy-btn" data-copy="any">Copy</button>
+        <div class="label">▲ Any agent · Cursor, Gemini CLI, Copilot, OpenCode, Windsurf + 70 more</div>
+        <code id="cmd-any"><span class="cmt"># asks which of your installed agents to add the skills to</span>
+npx skills add <span class="var">yayashuxue/solo-founder-playbook</span> -g</code>
+      </div>
+      <div class="block">
+        <button type="button" class="copy-btn" data-copy="gemini">Copy</button>
+        <div class="label">▲ Gemini CLI · extension</div>
+        <code id="cmd-gemini">gemini extensions install <span class="var">https://github.com/yayashuxue/solo-founder-playbook</span></code>
+      </div>
+      <div style="display:flex;justify-content:center;margin-top:14px;"><a class="btn outline-dark" href="https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dhttps%253A%252F%252Fgithub.com%252Fyayashuxue%252Fsolo-founder-playbook%26plugin%3Dsolo-founder-playbook" target="_blank" rel="noopener">Install in VS Code (Copilot) ↗</a></div>
     </div>
 
     <div class="hero-stats">
@@ -1201,6 +1213,8 @@ git clone --depth 1 <span class="var">https://github.com/yayashuxue/solo-founder
     agent: 'cmd-agent',
     claude: 'cmd-claude',
     codex: 'cmd-codex',
+    any: 'cmd-any',
+    gemini: 'cmd-gemini',
   };
   document.querySelectorAll('.copy-btn').forEach(btn => {
     btn.addEventListener('click', async () => {
