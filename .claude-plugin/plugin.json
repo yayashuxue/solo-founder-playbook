@@ -6,8 +6,18 @@
     "name": "yayashuxue",
     "email": "yayashuxue@gmail.com"
   },
-  "homepage": "https://solo-founder-playbook.vercel.app",
+  "homepage": "https://sfp.fyi",
   "repository": "https://github.com/yayashuxue/solo-founder-playbook",
   "license": "MIT",
-  "keywords": ["startup", "founder", "skills", "playbook", "advisor", "claude-code"]
+  "keywords": [
+    "startup",
+    "founder",
+    "solo-founder",
+    "skills",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli"
+  ]
 }

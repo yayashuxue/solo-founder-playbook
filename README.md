@@ -29,20 +29,42 @@ Or in two steps, on any version with plugin support:
 
 All 6 skills become available immediately. No restart needed.
 
-### OpenAI Codex (or fallback for Claude Code)
+### Any agent, one command (Codex, Cursor, Gemini CLI, Copilot, OpenCode, Windsurf and 70+ more)
 
 ```bash
-git clone --single-branch --depth 1 https://github.com/yayashuxue/solo-founder-playbook.git ~/.codex/skills/solo-founder-playbook && bash ~/.codex/skills/solo-founder-playbook/install-codex.sh
+npx skills add yayashuxue/solo-founder-playbook -g
 ```
 
-Restart Codex to pick up new skills.
+Uses the open [skills CLI](https://skills.sh). It asks which of your installed agents to add the skills to.
+
+### OpenAI Codex
+
+```bash
+codex plugin marketplace add yayashuxue/solo-founder-playbook
+```
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/yayashuxue/solo-founder-playbook
+```
+
+### VS Code (GitHub Copilot)
+
+[Install in VS Code](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dhttps%253A%252F%252Fgithub.com%252Fyayashuxue%252Fsolo-founder-playbook%26plugin%3Dsolo-founder-playbook)
+
+### Manual install (any agent that reads Agent Skills)
+
+```bash
+git clone --depth 1 https://github.com/yayashuxue/solo-founder-playbook.git /tmp/sfp && bash /tmp/sfp/install-codex.sh
+```
+
+Copies the 6 skill folders to `~/.agents/skills`. Pass another folder to install elsewhere, e.g. `bash /tmp/sfp/install-codex.sh ~/.cursor/skills`. Restart your agent afterwards.
 
 ### Update / Uninstall
 
-**Update (plugin):** `/plugin update solo-founder-playbook` (Claude Code)
-**Update (clone):** `cd ~/.codex/skills/solo-founder-playbook && git pull && bash install-codex.sh`
-**Uninstall (plugin):** `/plugin uninstall solo-founder-playbook`
-**Uninstall (clone):** `rm -rf ~/.codex/skills/solo-{analyze,failures,growth,patterns,playbook,roast} ~/.codex/skills/knowledge ~/.codex/skills/solo-founder-playbook`
+**Claude Code:** `/plugin update solo-founder-playbook` · `/plugin uninstall solo-founder-playbook`
+**Manual:** run the install command again to update; `rm -rf ~/.agents/skills/solo-{analyze,failures,growth,patterns,playbook,roast}` to uninstall.
 
 ## Skills
 
@@ -106,7 +128,7 @@ skills/
       failure-modes.md
       patterns.json
 install.sh                        # Claude (clone fallback) installer
-install-codex.sh                  # Codex installer
+install-codex.sh                  # Agent Skills installer (default ~/.agents/skills)
 ```
 
 ## Try in Browser First

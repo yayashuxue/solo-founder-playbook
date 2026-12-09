@@ -10,8 +10,8 @@ The user will either describe their situation (current plan, current crisis, pos
 ## Instructions
 
 1. **Read the knowledge base** first:
-   - Read `${CLAUDE_SKILL_DIR}/knowledge/failure-modes.md` for the curated failure taxonomy with frequencies and root causes
-   - If the user gives concrete details, also pull cross-cutting anti-patterns from `${CLAUDE_SKILL_DIR}/knowledge/patterns.json` (categories `Challenges/Failures`, `Validation`, `Cost/Expenses`, `Advice/Lessons`)
+   - Read `knowledge/failure-modes.md` (relative to this skill's folder) for the curated failure taxonomy with frequencies and root causes
+   - If the user gives concrete details, also pull cross-cutting anti-patterns from `knowledge/patterns.json` (relative to this skill's folder) (categories `Challenges/Failures`, `Validation`, `Cost/Expenses`, `Advice/Lessons`)
 
 2. **Identify the user's intent**:
    - **Diagnose**: They are mid-flight and worried — match their situation against failure modes and flag the highest-probability risks first
