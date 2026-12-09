@@ -1,0 +1,9 @@
+name: knowledge-sync
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/sync-knowledge.sh --check
+      - run: test -z "$(find skills -type l)" || (echo "symlinks are not allowed in skills/"; find skills -type l; exit 1)
